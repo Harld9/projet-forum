@@ -11,3 +11,4 @@ node_modules/
 
 # Dossier pour les minis tests
 test
+.DS_Store
